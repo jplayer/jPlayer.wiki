@@ -1,7 +1,7 @@
 Welcome to the jPlayer wiki!
 
 For documentation on how to use jPlayer:
-http://www.happyworm.com/jquery/jplayer
+"www.happyworm.com/jquery/jplayer":http://www.happyworm.com/jquery/jplayer
 
 For support and discussion:
-http://groups.google.com/group/jplayer
+"groups.google.com/group/jplayer":http://groups.google.com/group/jplayer
