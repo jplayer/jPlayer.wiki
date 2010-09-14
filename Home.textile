@@ -1,6 +1,6 @@
 Welcome to the jPlayer wiki!
 
-For documentation on how to use jPlayer:
+For demonstrations and documentation on how to use jPlayer:
 "www.happyworm.com/jquery/jplayer":http://www.happyworm.com/jquery/jplayer
 
 For support and discussion:
