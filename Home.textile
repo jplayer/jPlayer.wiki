@@ -1,7 +1,14 @@
-Welcome to the jPlayer wiki!
-
-For demonstrations and documentation on how to use jPlayer:
-"www.jplayer.org":http://www.jplayer.org/
-
 For support and discussion:
 "groups.google.com/forum/#!forum/jplayer":https://groups.google.com/forum/#!forum/jplayer
+
+jPlayer:
+"jplayer.org":http://jplayer.org/
+
+jPlayer demonstrations:
+"jplayer.org/latest/demos/":http://jplayer.org/latest/demos/
+
+jPlayer documentation:
+"jplayer.org/latest/developer-guide/":http://jplayer.org/latest/developer-guide/
+
+jPlayer Quick Start Guide:
+"jplayer.org/latest/quick-start-guide/":http://jplayer.org/latest/quick-start-guide/
