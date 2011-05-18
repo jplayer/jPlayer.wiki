@@ -4,4 +4,4 @@ For demonstrations and documentation on how to use jPlayer:
 "www.jplayer.org":http://www.jplayer.org/
 
 For support and discussion:
-"groups.google.com/group/jplayer":http://groups.google.com/group/jplayer
+"groups.google.com/forum/#!forum/jplayer":https://groups.google.com/forum/#!forum/jplayer
