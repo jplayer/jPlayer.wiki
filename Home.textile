@@ -2,7 +2,7 @@ For support and discussion:
 "groups.google.com/forum/#!forum/jplayer":https://groups.google.com/forum/#!forum/jplayer
 
 jPlayer:
-""jplayer.org":http://jplayer.org/":https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip
+"jplayer.org":http://jplayer.org/":https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip
 
 jPlayer demonstrations:
 "jplayer.org/latest/demos/":http://jplayer.org/latest/demos/
