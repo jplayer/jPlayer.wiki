@@ -1,13 +1,1 @@
-For support and discussion:
-"groups.google.com/forum/#!forum/jplayer":https://groups.google.com/forum/#!forum/jplayer
-
-jPlayer:
-"jplayer.org":https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip
-jPlayer demonstrations:
-"jplayer.org/latest/demos/":https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip
-
-jPlayer documentation:
-"jplayer.org/latest/developer-guide/":http://jplayer.org/latest/developer-guide/
-
-jPlayer Quick Start Guide:
-"jplayer.org/latest/quick-start-guide/":https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip
+baby3110/my-repo
